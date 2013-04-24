@@ -17,8 +17,11 @@ However it seems to be rather limiting in one way, nearly all extensions which g
 So really, if you want a browser with lots of features and don't care about privacy/speed, you get Chromium. If you want a fast, lightweight, customizable browser, you get Firefox, and that's all there is to it. 
 
 Usability: 10/10 (Insane number of minimalistic but powerful features. Feature-wise, this browser wins outright)
+
 Aesthetics: 8/10 (Meh, it looks NICE, but is customizable and the Themes don't do MUCH (and are fairly hard to find in my opinion)
+
 Performance: 7/10 (Technically the fastest browser on Earth, realistically rather slow and rugged. This (oddly) isn't a browser for speed.)
+
 Overall: 8/10 (Well, it is supposedly the most popular browser, but popularity doesn't mean much. All popularity has done to Chromium is made it cluttered. It has tons of features, but Google aren't particularly truthful when they say it is a 'fast, secure browser'. Just be careful.)
 
 Written by Adam.
