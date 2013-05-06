@@ -1,6 +1,7 @@
 Version 12.04 (LXDE with Ubuntu 12.04.2 LTS)
 
 This review is more of a Windows XP vs Lubuntu argument but it functions perfectly well as a review.
+GUYS LISTEN LINUX IST DER BESTE JA?! LINUX MASTER RACE! LINUX MASTER RACE! WE ARE BETTER THAN YOU BECAUSE LINUX IS BETTER! WE ARE SUPREME! SUBMIT TO OUR AUTHORITY!
 
 OK, you think that Windows XP is an old, boring, outdated OS because Microsoft keep telling you to get Windows 7 and you can't upgrade because your PC is too bad. Don't fall into the commercial trap. You don't NEED to upgrade at all! Don't buy a new PC, don't buy Windows 7. There are alternatives. One alternative is to install a Linux distribution called Lubuntu. It is like Windows XP (and it can run on your bad PC) except it is so, so much better. See below for why.
 
@@ -53,8 +54,9 @@ Usability: 8/10 (It is just like Windows XP and runs just like Windows XP, somet
 
 Size: 7/10 (It isn't SliTaz, or Slax, or Damn Small Linux, or Puppy Linux but it is smaller than Xubuntu and that makes up for something, it is pretty small at 4GB and should be fine for all your old PCs.)
 
-Performance: 9/10 (Rarely has problems with speed. My old PC had been going a little slower before I got my desktop but Sam has assured me it is an odd occurrence. Don't worry about it. It is way way faster than Windows XP and that is really all that matters.)
+Performance: 8/10 (Rarely has problems with speed. My old PC had been going a little slower before I got my desktop but Sam has assured me it is an odd occurrence. Don't worry about it. It is way way faster than Windows XP and that is really all that matters.)
 
-Overall: 8/10 (A truly remarkable OS, not perfect, but it won't be until all developers support Linux.)
+Overall: 10/10 (A truly remarkable OS, not perfect, but it won't be until all developers support Linux.)
+GUYS LISTEN LINUX IST DER BESTE JA?! LINUX MASTER RACE! LINUX MASTER RACE! WE ARE BETTER THAN YOU BECAUSE LINUX IS BETTER! WE ARE SUPREME! SUBMIT TO OUR AUTHORITY!
 
 Written by Adam.
