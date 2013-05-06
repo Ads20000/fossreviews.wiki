@@ -18,4 +18,6 @@ Performance: 9/10 (One of the fastest browsers on the planet, supposedly only su
 
 Overall: 9/10 (No browser is perfect, this is probably the best one and none will surpass it because of the massive collaboration work on FF)
 
+#PROCRASTINATION #INTOXICATION
+
 Written by Adam.
