@@ -50,9 +50,7 @@ Performance: 5/10 (Depends on your internet connection)
 
 Overall: 6/10 (Only because it is good at some things above, 6 is the closest average, that's the only reason for that number, it's not worth using, if you want something like Chromium OS except with a hard drive, go grab Xubuntu (our review: 9/10) or Lubuntu (our review: 8/10) and download Google Chrome onto them, they actually boot faster in many cases and give you get a hard drive)
 
-SUCH A GOOD REVIEW, DEFINITLY SHOWS BOTH SIDES OF THE STORY.................
-
-[http://www.youtube.com/watch?v=rtwljeQgW0g&list=PL9FFEEE3A63FF03B2]
+[http://www.youtube.com/watch?v=FFt2pqD-S9w]
 
 Please keep checking CodeBundle's video on Chromium OS and downvote the comments from the Google fanboys so that CodeBundle can ban them. Thanks.
 
