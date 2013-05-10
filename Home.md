@@ -8,3 +8,5 @@ Version numbering: If you update a review to review a new version of the program
 The 'Total' score is the mean of the others, round as appropriate.
 
 Also, all of your contributions are licensed under CC-BY 3.0. This means that anyone can use your information as long as they link back to the site or otherwise attribute us.
+
+CiabattaMatter (low-key vandal): I wanted to make this easy to change so that it could be easily improved by the world as a whole, however you have proved your point and I will put this in the 'Code' section at some point and people will have to make Pull Requests instead. I will also consider switching to Wikia.
