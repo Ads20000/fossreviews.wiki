@@ -9,4 +9,4 @@ The 'Total' score is the mean of the others, round as appropriate.
 
 Also, all of your contributions are licensed under CC-BY 3.0. This means that anyone can use your information as long as they link back to the site or otherwise attribute us.
 
-CiabattaMatter (low-key vandal): I wanted to make this easy to change so that it could be easily improved by the world as a whole, however you have proved your point and I will put this in the 'Code' section at some point and people will have to make Pull Requests instead. I will also consider switching to Wikia.
+CiabattaMatter (low-key vandal): Actually, in response to your light vandalism, feel free to do more. This is a Wiki page, the actual website is the verified pages, if you vandalize, I can simply ignore the changes and revert when I have time. Hopefully there will be some decent edits eventually. Anyhow, Wikipedia is easy to vandalize...
