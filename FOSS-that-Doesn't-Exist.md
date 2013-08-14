@@ -4,6 +4,6 @@ If the idea really hasn't been done, then add it to this list on GitHub (not liv
 If an idea that is listed here has been done, then add it to this page and take it off here on GitHub (not live)
 If a piece of FOSS doesn't exist on a certain platform, go compile it for that platform/make a package for it, it won't be listed here
 
-    Meme Creator
+    Meme Creator [Meme Generator]
     Multiplayer Online Battle Arena [League of Legends]
     3D Platformer [Mario Galaxy]
