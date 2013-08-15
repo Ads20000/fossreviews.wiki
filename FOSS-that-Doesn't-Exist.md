@@ -7,3 +7,4 @@ If a piece of FOSS doesn't exist on a certain platform, go compile it for that p
     Meme Creator [Meme Generator]
     Multiplayer Online Battle Arena [League of Legends]
     3D Platformer [Mario Galaxy]
+    Online Trading/Collectible Card Game [Pokemon: The Trading Card Game Online]
