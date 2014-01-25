@@ -1,4 +1,4 @@
-Version 12.04 (LXDE with Ubuntu 12.04.2 LTS)
+Version 13.10
 
 This review is more of a Windows XP vs Lubuntu argument but it functions perfectly well as a review.
 
@@ -30,8 +30,8 @@ Minesweeper - Penguin Minesweeper
 Spider Solitaire - Penguin Spider
 Command Prompt - LXTerminal
 Google Talk, Facebook Chat etc... - Bundled into one program, Pidgin (but an Empathy download would be better, less dodgy and easier to setup although it is still quite buggy)
-Windows Live Mail/MS Outlook - Sylpheed (but Mozilla Thunderbird is better in my opinion (which has the best logo ever!)
-Internet Explorer - Chromium (but Mozilla Firefox is better than my opinion
+Windows Live Mail/MS Outlook - Sylpheed (but Mozilla Thunderbird is better in my opinion (which has the best logo ever!))
+Internet Explorer - Mozilla Firefox
 
 - And there are millions of varients of the above so you can get exactly what you want.
 - It is very easy to use.
@@ -44,17 +44,17 @@ Internet Explorer - Chromium (but Mozilla Firefox is better than my opinion
 - With Firefox, its probably competitive to the time to boot in Chrome OS...except you can do stuff when you have no Internet, you have a hard drive.
 
 Install Tutorial:
-USB Stick: http://www.ubuntu.com/download/help/create-a-usb-stick-on-windows (or choose a method on the right depending on your operating system) but select Lubuntu 12.10 on the drop-down list (if it is there, if it isn't, select Lubuntu 12.04.2 LTS or 10.04.4 LTS) instead of normal Ubuntu.
+USB Stick: http://www.ubuntu.com/download/help/create-a-usb-stick-on-windows (or choose a method on the right depending on your operating system) but select Lubuntu 13.10 on the drop-down list (if it is there, if it isn't, select Lubuntu 12.04.2 LTS or 10.04.4 LTS) instead of normal Ubuntu.
 
-CD: Go here: http://cdimage.ubuntu.com/lubuntu/releases/12.10/release/ and select the first link to download Lubuntu and then do all the steps in the following link: http://www.ubuntu.com/download/help/burn-a-dvd-on-windows (or choose a method on the right depending on your operating system). If this doesn't work, try http://cdimage.ubuntu.com/lubuntu/releases/12.04/release/ instead to get your disk image (.iso).
+CD: Go here: http://cdimage.ubuntu.com/lubuntu/releases/13.10/release/ and select the first link to download Lubuntu and then do all the steps in the following link: http://www.ubuntu.com/download/help/burn-a-dvd-on-windows (or choose a method on the right depending on your operating system). If this doesn't work, try http://cdimage.ubuntu.com/lubuntu/releases/12.04/release/ instead to get your disk image (.iso).
 
 As for the review side of things:
 Usability: 8/10 (It is just like Windows XP and runs just like Windows XP, somethings take longer but some things take a shorter amount of time. If you are a hard core gamer or a hard core commercial fanboy you might have some trouble with stuff but WINE or CodeWeavers should help you with this.)
 
-Size: 7/10 (It isn't SliTaz, or Slax, or Damn Small Linux, or Puppy Linux but it is smaller than Xubuntu and that makes up for something, it is pretty small at 4GB and should be fine for all your old PCs.)
+Size: 10/10 (It isn't SliTaz, or Slax, or Damn Small Linux, or Puppy Linux, or Tiny Core Linux but it is smaller than Xubuntu and most other distributions it is pretty small at 693MB and should be fine for all your old PCs.)
 
 Performance: 9/10 (Rarely has problems with speed. My old PC had been going a little slower before I got my desktop but Sam has assured me it is an odd occurrence. Don't worry about it. It is way way faster than Windows XP and that is really all that matters.)
 
-Overall: 8/10 (A truly remarkable OS, not perfect, but it won't be until all developers support Linux.)
+Overall: 9/10 (A truly remarkable OS, not perfect, but it won't be until all developers support Linux.)
 
-Written by Adam.
+Written by Adam. Edit this review here (not live): https://github.com/Ads20000/fossreviews/wiki/Lubuntu-%28LXDE-with-Ubuntu-LTS%29/_edit
