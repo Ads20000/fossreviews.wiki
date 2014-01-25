@@ -1,4 +1,5 @@
 Version 12.10
+Still applies (13.10)
 
 The readers of this review are most probably Linux fans. But have you ever given the opposition a second look? I am currently writing this from a Windows 7 computer and I am not having trouble with anything. I haven’t for years. So why is Linux so good? I found this out recently as my laptop became extremely slow while running Windows 7. It was running fine for about a year, but (probably due to a recent computer upgrade) seemed to take a millennia to load and shut-down. I wanted the fast loading time I was accustomed to, so decided to purchase advanced system care which, unlike my desktop, didn’t seem to make any effect. According to my friends, the solution to this was simple – load Xubuntu 12.10, the XFCE variant of Ubuntu.
 
