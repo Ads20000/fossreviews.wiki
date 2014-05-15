@@ -15,3 +15,5 @@ Size: 7/10 (Too big to fit on a CD but is pretty good considering it is less tha
 Performance: 10/10 (I gave this a 5/10 when 13.04 was released because it was running slowly on my desktop but I have a laptop from about the same time (still older than most peoples') and, actually, it is VERY fast. Boots in 40s (on this old thing, that's FAST) and is extremely responsive. No problems at all and, if there is, that's due to a lack of RAM or CPU power, the interface itself is not at fault. I imagine that even 'lightweight' interfaces wouldn't run much faster on this laptop)
 
 Overall: 9/10 (It is the operating system that you should run. It is the most popular desktop Linux operating system and it will exist on every other form factor as well by 2014. This IS the future of computing)
+
+Written by Adam.
